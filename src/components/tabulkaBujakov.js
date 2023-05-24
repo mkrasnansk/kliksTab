@@ -4,7 +4,7 @@ import { columns } from "../dummy/columns";
 
 export const TabulkaBujakov = (props) => {
 	const [rows, setRows] = useState(JSON.parse(localStorage.getItem("data")));
-	const [oneEditPerDay, setOneEditPerDay] = useState(new Date());
+	const [oneEditPerDay] = useState(new Date());
 	const saveDeviceCell = (params, val) => {
 		const year = oneEditPerDay.getFullYear();
 		const month = oneEditPerDay.getMonth() + 1;

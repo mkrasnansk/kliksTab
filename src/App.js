@@ -5,7 +5,6 @@ import { TabulkaBujakov } from "./components/tabulkaBujakov";
 import { bujaci } from "./dummy/bujaci";
 function App() {
 	const [start, setStart] = useState(false);
-	const [date, setDate] = useState(new Date());
 	const render = () => {
 		return (
 			<Container maxWidth="lg" sx={{ height: "100vh" }}>
